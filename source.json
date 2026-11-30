@@ -4,9 +4,8 @@
   "version": "v0.11.3",
   "commit_sha": "ed8a7a86c89d859952f3c24667a413b2a7183183",
   "url": "https://github.com/FirelyTeam/firely-terminal-pipeline",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:7839ba5ebd1b13bc2af1f1ad357708db90a63ae20159d5e87390956d1ecf427d"
+  "harden_agent_version": "2"
 }

@@ -1,5 +1,0 @@
-{
-  "resourceType": "Patient",
-  "id": "example",
-  "name": [{ "family": "Doe" }]
-}
