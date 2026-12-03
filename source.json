@@ -1,6 +1,11 @@
 {
   "owner": "FirelyTeam",
   "repo": "firely-terminal-pipeline",
-  "version": "",
-  "url": "https://github.com/FirelyTeam/firely-terminal-pipeline"
+  "version": "v0.11.6",
+  "commit_sha": "43787762f4a6fd71d9941083d3bce023dea234b2",
+  "url": "https://github.com/FirelyTeam/firely-terminal-pipeline",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
